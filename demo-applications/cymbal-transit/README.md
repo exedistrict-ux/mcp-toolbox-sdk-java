@@ -112,7 +112,7 @@ mvn clean install -U
 and
 
 ``` bash
-mvn sprint-boot:run
+mvn spring-boot:run
 ```
 
 or 
